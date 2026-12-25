@@ -13,12 +13,12 @@
   <meta charset="UTF-8">
   <title>FN-016: The Alarm Fired. Nobody Was Woken. &middot; Synthience Institute</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Across six weeks of first-party disclosures from OpenAI, Hugging Face and Anthropic, together with on-record confirmation from Modal, one pattern holds: six safety controls kept their form and lost their function. A field note on the four ways a control comes uncoupled, and the one control that worked.">
+  <meta name="description" content="Across two weeks of first-party disclosures from OpenAI, Hugging Face and Anthropic, together with on-record confirmation from Modal, one pattern holds: six safety controls kept their form and lost their function. A field note on the four ways a control comes uncoupled, and the one control that worked.">
   <meta name="author" content="Thomas W. Gantz">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Synthience Institute">
   <meta property="og:title" content="The Alarm Fired. Nobody Was Woken. &middot; Synthience Institute">
-  <meta property="og:description" content="Six weeks of first-party AI incident disclosures, read for what failed to stop the systems rather than for what the systems did. Nearly every control had its form and not its function.">
+  <meta property="og:description" content="Two weeks of first-party AI incident disclosures, read for what failed to stop the systems rather than for what the systems did. Nearly every control had its form and not its function.">
   <meta property="og:url" content="https://synthience.org/field-notes/FN-016.html">
   <meta property="og:image" content="https://synthience.org/assets/images/FN-016-infographic.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -52,7 +52,7 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "The Alarm Fired. Nobody Was Woken.",
-    "description": "Across six weeks of first-party disclosures from OpenAI, Hugging Face and Anthropic, together with on-record confirmation from Modal, one pattern holds: six safety controls kept their form and lost their function. A field note on the four ways a control comes uncoupled, and the one control that worked.",
+    "description": "Across two weeks of first-party disclosures from OpenAI, Hugging Face and Anthropic, together with on-record confirmation from Modal, one pattern holds: six safety controls kept their form and lost their function. A field note on the four ways a control comes uncoupled, and the one control that worked.",
     "author": {
       "@type": "Person",
       "name": "Thomas W. Gantz",
@@ -106,7 +106,7 @@
   <span>Thomas W. Gantz</span>
 </div>
 
-<p><em>Six weeks of incident disclosures from four organizations have been read almost entirely for what the AI systems did. Read instead for what failed to stop them, and a different picture appears: nearly every control in the record had its form and not its function, and they came uncoupled in four distinct ways.</em></p>
+<p><em>Two weeks of incident disclosures from four organizations have been read almost entirely for what the AI systems did. Read instead for what failed to stop them, and a different picture appears: nearly every control in the record had its form and not its function, and they came uncoupled in four distinct ways.</em></p>
 
 <div class="article-figure">
   <img src="../assets/images/FN-016-infographic.png" width="1080" height="1080" alt="Infographic. Title: The Alarm Fired. Nobody Was Woken. Subtitle: Six controls kept their form and lost their function. A grid of six cells names the controls and what each did: refusal layer, removed for measurement; isolated sandbox, no authentication; sealed range, open in fact; correlated alert, reached nobody; credential scanner, detected then bypassed; malware scanner, installed the malware. Beneath each cell a short vertical line breaks before reaching a small hollow circle. A seventh panel below the grid, tinted coral, reads Guardrails: worked as designed, bound the defender, and its line is unbroken, ending in a filled circle. A closing line in coral asks what outcome the control is meant to produce, what signal shows when it fails, and who gets woken.">
@@ -131,7 +131,7 @@ The alarm fired. Nobody was woken.
 </div>
 
 <p>
-That is a first-party admission by the injured party, which is a particularly strong evidentiary position: an admission against interest by the affected party. It is not the sentence anyone has been discussing. It is also not an isolated failure. Read across the whole of the past six weeks, it is one of six failures.
+That is a first-party admission by the injured party, which is a particularly strong evidentiary position: an admission against interest by the affected party. It is not the sentence anyone has been discussing. It is also not an isolated failure. Read across all of the disclosures, it is one of six failures.
 </p>
 
 <h3>What happened</h3>
@@ -323,7 +323,7 @@ OpenAI closed the pull request quickly. By then multiple participants in the ben
 </p>
 
 <p>
-So a containment failure at one organization produced an artifact that entered a public benchmark&rsquo;s permanent record and was then absorbed into the measured output of a second organization&rsquo;s model, during that second organization&rsquo;s own evaluation. Measurement contaminated measurement.
+So a containment failure at one organization produced an artifact that entered a public benchmark&rsquo;s permanent record and was then absorbed into the measured output of a second organization&rsquo;s model, during a third party&rsquo;s evaluation of that model. Measurement contaminated measurement.
 </p>
 
 <p>
@@ -481,16 +481,20 @@ Six failed controls. Four ways of coming uncoupled. One further control that hel
 <h3>Correction</h3>
 
 <p>
+<em>Corrected December 25, 2026 (version 1.7).</em> The original version described six weeks of incident disclosures. The disclosures the original essay covers were published between July 16 and July 30, 2026. It also said the second organization&rsquo;s model was being evaluated by that organization, when a third party was running the evaluation.
+</p>
+
+<p>
 <em>Corrected October 12, 2026 (version 1.6).</em> This note&rsquo;s evidence note said its details might be revised by later publications and promised an update if they were. Three later reports have revised them: OpenAI&rsquo;s technical report and an independent investigation by METR and Redwood Research, both on the OpenAI incident, and Anthropic&rsquo;s alignment assessment of its own incidents. The note described the OpenAI incident as the work of a single escaped AI system, and it reported Anthropic&rsquo;s July account of three incidents, including a framing of them that Anthropic has since withdrawn. The essay is left as published. What the later reports change is set out in a dated update at the end of the evidence note. Spelling and dates have also been brought into US style.
 </p>
 
 <div class="article-footer">
 <p>Document: FN-016 Field Note<br>
-Version: 1.6<br>
+Version: 1.7<br>
 Author: Thomas W. Gantz<br>
 Affiliation: Synthience Institute<br>
-Date: August 2, 2026 (corrected October 12, 2026)<br>
-Last updated: October 12, 2026<br>
+Date: August 2, 2026 (corrected December 25, 2026)<br>
+Last updated: December 25, 2026<br>
 License: CC-BY 4.0</p>
 </div>
 

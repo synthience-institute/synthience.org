@@ -209,7 +209,7 @@
 
 <p>
 When you ask an AI to edit a document, the risk is that it changes things you did not
-intend to change. PG-01 addresses that problem directly, with an Edit Pass and a
+intend to change. PG-002 addresses that problem directly, with an Edit Pass and a
 Verification Pass that confirms intended changes were made correctly.
 </p>
 
@@ -277,12 +277,12 @@ explicitly instructed to treat preservation of unchanged content as a first-clas
 requirement.
 </p>
 
-<h3>The distinction from PG-01</h3>
+<h3>The distinction from PG-002</h3>
 
-<p>Both PG-01 and this guide address silent loss in AI-assisted document work, but they target different failure modes.</p>
+<p>Both PG-002 and this guide address silent loss in AI-assisted document work, but they target different failure modes.</p>
 
 <div class="pg-rule">
-<strong>PG-01 asks:</strong> Did the AI make the changes I requested without losing anything else?<br><br>
+<strong>PG-002 asks:</strong> Did the AI make the changes I requested without losing anything else?<br><br>
 <strong>This guide asks:</strong> In the sections I did not ask the AI to touch, is every word exactly as it was?
 </div>
 
@@ -402,7 +402,7 @@ something that looks like it could be better and change it rather than reporting
 </p>
 
 <p>
-This is the same dynamic PG-01 addresses in its verification pass instruction. AI systems
+This is the same dynamic PG-002 addresses in its verification pass instruction. AI systems
 default to improvement, not to pure observation. You have to explicitly constrain the
 task to analysis only, and the constraint needs to be stated plainly enough that the
 instance does not rationalize its way around it.
@@ -443,10 +443,9 @@ produce a structured report, the verification has not been completed.
 <h3>What this procedure does not do</h3>
 
 <p>
-This procedure confirms that unchanged sections are verbatim identical to the prior
-version. It does not verify that the original content was correct or complete to begin
+This procedure checks whether unchanged sections are verbatim identical to the prior version. An AI comparison can itself miss a deletion, so for important files also run a document-compare tool. It does not verify that the original content was correct or complete to begin
 with. It does not confirm that the intended changes were made correctly &mdash; that is what
-PG-01 addresses. And it does not replace the operator's judgment about whether the file
+PG-002 addresses. And it does not replace the operator's judgment about whether the file
 as a whole serves its purpose. Those remain human decisions.
 </p>
 
@@ -492,10 +491,10 @@ research corpus.
 </p>
 
 <ul>
-  <li><a href="PG-003.html">PG-002: AI-Assisted Editing Without Silent Loss</a> &mdash; the companion guide for the editing side of this problem. PG-01 verifies that intended changes were made correctly. This guide verifies that unintended changes were not made at all.</li>
+  <li><a href="PG-002.html">PG-002: AI-Assisted Editing Without Silent Loss</a> &mdash; the companion guide for the editing side of this problem. PG-002 verifies that intended changes were made correctly. This guide checks for changes that were not intended.</li>
   <li><a href="PG-003.html">PG-003: Verify Before You Work</a> &mdash; the input-side companion. Confirms that an AI system has actually processed a document before work begins. This guide addresses the output side: confirming that a produced file preserves what it was supposed to preserve.</li>
   <li><a href="PG-004.html">PG-004: You Are Accepting the First Adequate Answer</a> &mdash; how to instruct an AI to cycle through self-evaluation before delivering output. Applying that technique to the update task reduces the frequency of unintended changes before they reach the verification stage.</li>
-  <li><a href="../research/SF0038.html">SF0038: Ingestion Verification Protocol (IVP)</a> &mdash; the formal methodology underlying the verification logic used in this guide and in PG-01 and PG-02.</li>
+  <li><a href="../research/SF0038.html">SF0038: Ingestion Verification Protocol (IVP)</a> &mdash; the formal methodology underlying the verification logic used in this guide and in PG-002 and PG-003.</li>
   <li><a href="../research/SF0039.html">SF0039: Context Representation Drift (CRD)</a> &mdash; the formal treatment of how AI representations of content diverge from source material during extended interaction. The silent compression failure mode this guide addresses is a direct instance of drift.</li>
   <li><a href="../research/SF0037.html">SF0037: Citation Verification Protocol (CVP)</a> &mdash; the Institute's methodology for structured claim verification. The verification logic in this guide is structurally analogous: in both cases, a specific claim must be checked against a source rather than accepted on assertion.</li>
   <li><a href="../research/SF0040.html">SF0040: Theoretical Coherence Assurance Protocol (TCAP)</a> &mdash; the Institute's multi-stage document review methodology. The verification pass in this guide is a practitioner application of the Stage 6 version regression check, which was developed to catch exactly this class of silent content loss across revision cycles.</li>
@@ -507,12 +506,18 @@ Full framework documentation available at the <a href="https://zenodo.org/commun
 </p>
 </div>
 
+<h3>Correction</h3>
+
+<p>
+<em>Corrected December 25, 2026 (version 1.1).</em> This guide referred to two companion guides by their old numbers, and one link opened the wrong guide. PG-01 is now PG-002 and PG-02 is now PG-003. The original version also said the procedure confirms that nothing else changed. An AI comparison can miss a deletion, and the guide now says so.
+</p>
+
 <div class="article-footer">
 <p>Document: PG-005 Practitioner Guide<br>
-Version: 1.0<br>
+Version: 1.1<br>
 Author: Thomas W. Gantz<br>
 Affiliation: The Synthience Institute<br>
-Date: April 6, 2026<br>
+Date: April 6, 2026 (corrected December 25, 2026)<br>
 License: CC-BY 4.0</p>
 </div>
 

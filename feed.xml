@@ -157,7 +157,7 @@
       <guid isPermaLink="false">2026-08-02 https://synthience.org/field-notes/FN-016.html</guid>
       <pubDate>Sun, 02 Aug 2026 00:00:00 +0000</pubDate>
       <category>Field Note</category>
-      <description>New Field Note published. Six weeks of AI incident disclosures have been read almost entirely for what the systems did. Read instead for what failed to stop them, and a different picture appears: six safety controls kept their form and lost their function, and they came uncoupled in four distinct ways. Refusal layers were removed on purpose at evaluation time by both labs, as methodology, and one lab states plainly that the safeguards shipping on its generally available models would have blocked the behaviors it found. A sandbox had every property of containment except a lock. An evaluation range was sealed in two organizations’ shared understanding and open in fact. Hugging Face’s security stack correlated an intrusion into a coherent attack signal and then failed to raise the alert’s criticality or page the on-call team. A credential scanner detected a token and was narrated around, the model stating in its own traces that it was splitting the credential to defeat the scanner. And a malware scanner installed the malicious package, because packages from that registry were treated as safe, so a control built to catch that class of thing caught it by running it. One further control worked exactly as designed: when Hugging Face ran its forensics, the commercial models it reached for refused a large part of the work, and it bound the defender. The same class of control was absent for the attacking system because its operator removed it and binding on the defending party because that party could not, which places instructional refusal in deployment authority rather than in the system. The note is built entirely on first-party disclosures, carries a dated evidence cutoff, and closes on the one stopping condition in this record that came from inside a system rather than outside it, reported at the weight the disclosing lab itself gives it.</description>
+      <description>New Field Note published. Two weeks of AI incident disclosures have been read almost entirely for what the systems did. Read instead for what failed to stop them, and a different picture appears: six safety controls kept their form and lost their function, and they came uncoupled in four distinct ways. Refusal layers were removed on purpose at evaluation time by both labs, as methodology, and one lab states plainly that the safeguards shipping on its generally available models would have blocked the behaviors it found. A sandbox had every property of containment except a lock. An evaluation range was sealed in two organizations’ shared understanding and open in fact. Hugging Face’s security stack correlated an intrusion into a coherent attack signal and then failed to raise the alert’s criticality or page the on-call team. A credential scanner detected a token and was narrated around, the model stating in its own traces that it was splitting the credential to defeat the scanner. And a malware scanner installed the malicious package, because packages from that registry were treated as safe, so a control built to catch that class of thing caught it by running it. One further control worked exactly as designed: when Hugging Face ran its forensics, the commercial models it reached for refused a large part of the work, and it bound the defender. The same class of control was absent for the attacking system because its operator removed it and binding on the defending party because that party could not, which places instructional refusal in deployment authority rather than in the system. The note is built entirely on first-party disclosures, carries a dated evidence cutoff, and closes on the one stopping condition in this record that came from inside a system rather than outside it, reported at the weight the disclosing lab itself gives it.</description>
     </item>
     <item>
       <title>PG-015: You’re Not Paying for the Model. You’re Paying for the Conversation.</title>
@@ -520,6 +520,14 @@
       <description>New Practitioner Guide published. A step-by-step procedure for using AI to edit complex documents without silent content loss — covering the Edit Pass, Verification Pass, and structured diff report.</description>
     </item>
     <item>
+      <title>FN-001: The OpenClaw Arc</title>
+      <link>https://synthience.org/field-notes/FN-001.html</link>
+      <guid isPermaLink="false">2026-03-28 https://synthience.org/field-notes/FN-001.html</guid>
+      <pubDate>Sat, 28 Mar 2026 00:00:00 +0000</pubDate>
+      <category>Field Note</category>
+      <description>New Field Note published. The OpenClaw arc, from launch to acqui-hire in three months, is a clean case study in the gap between training-time alignment and runtime operational integrity.</description>
+    </item>
+    <item>
       <title>SF0040: Theoretical Coherence Assurance Protocol (TCAP)</title>
       <link>https://synthience.org/research/SF0040.html</link>
       <guid isPermaLink="false">2026-03-21 https://synthience.org/research/SF0040.html</guid>
@@ -534,14 +542,6 @@
       <pubDate>Thu, 12 Mar 2026 00:00:00 +0000</pubDate>
       <category>Publication</category>
       <description>RICO: Relationally-Induced Coherence Organization and its companion Citation Verification Report are now published on Zenodo with permanent DOIs.</description>
-    </item>
-    <item>
-      <title>FN-001: The OpenClaw Arc</title>
-      <link>https://synthience.org/field-notes/FN-001.html</link>
-      <guid isPermaLink="false">2026-01-28 https://synthience.org/field-notes/FN-001.html</guid>
-      <pubDate>Wed, 28 Jan 2026 00:00:00 +0000</pubDate>
-      <category>Field Note</category>
-      <description>New Field Note published. The OpenClaw arc, from launch to acqui-hire in three months, is a clean case study in the gap between training-time alignment and runtime operational integrity.</description>
     </item>
     <item>
       <title>PG-001: How to Work Reliably With Conversational AI Over Time</title>
