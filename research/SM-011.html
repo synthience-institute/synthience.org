@@ -123,7 +123,7 @@
 
 <div class="meta-block">
   <span class="meta-label">Document ID</span><span class="meta-value">SM-011</span>
-  <span class="meta-label">Version</span><span class="meta-value">v1.9 | September 2026</span>
+  <span class="meta-label">Version</span><span class="meta-value">v2.1 | December 2026</span>
   <span class="meta-label">Author</span><span class="meta-value">Thomas W. Gantz</span>
   <span class="meta-label">Affiliation</span><span class="meta-value">The Synthience Institute</span>
   <span class="meta-label">Keywords</span><span class="meta-value">delegated monitoring, coherence monitoring, drift detection, AI governance, organizational AI, verification architecture, human oversight, AI alignment</span>
@@ -174,7 +174,7 @@
 
 <p>The common failure across all three alternatives is instructive. Fully automated monitoring fails because the critical judgment cannot be specified in advance. Sampling fails because the failures are not uniformly distributed. Hierarchical review fails because it reproduces satisficing at every level. What the AI continuity monitoring problem requires is an architecture that provides continuous observational coverage across the full interaction surface (addressing the capacity problem), directs attention to locations where failure is structurally most likely (addressing the distribution problem), and delivers its outputs to human judgment in a form that makes the judgment exercisable without requiring the judge to re-execute the monitoring function (addressing the satisficing problem).</p>
 
-<p>This is the structural requirement that the observation/adjudication separation satisfies. The observation function provides continuous coverage and directed attention at scales exceeding human capacity. The adjudication function provides the interpretive judgment that cannot be automated. The separation between them ensures that human judgment is exercised over well-defined, structurally bounded questions (is this flagged divergence genuine drift or acceptable variation?) rather than over the unbounded question of organizational coherence. This architectural pattern is not novel to the AI continuity domain. Research on high-reliability organizations has documented the same structural separation as a defining feature of organizations that maintain safety at scales exceeding individual monitoring capacity. LaPorte and Consolini (1991) demonstrated that reliable performance in high-hazard organizations depends on empowering frontline operational units to detect and surface anomalies (the observation function) while reserving adjudicative authority for organizational roles with the contextual understanding to distinguish genuine threats from acceptable variation (the adjudication function). The reliability of the system depends on the separation between these functions, not despite it: collapsing observation and adjudication into a single role produces either overwhelmed adjudicators or under-qualified observers, both of which degrade system reliability. In the HRO cases LaPorte and Consolini studied, the observation function operates on systems with intrinsic quality signals (physical indicators, observable conditions), whereas AI continuity monitoring requires observation through active comparison against an external reference standard because AI output carries no intrinsic quality signal. This disanalogy makes the AI continuity case more demanding than the HRO case, not less: the observation function cannot rely on frontline human operators detecting visible anomalies but must be supported by monitoring functions capable of continuous canonical comparison at scale. The HRO literature establishes the functional separation as an organizational reliability principle; SM-011 extends that principle to a domain where the observation function requires dedicated architectural support rather than trained human perception.</p>
+<p>This is the structural requirement that the observation/adjudication separation satisfies. The observation function provides continuous coverage and directed attention at scales exceeding human capacity. The adjudication function provides the interpretive judgment that cannot be automated. The separation between them ensures that human judgment is exercised over well-defined, structurally bounded questions (is this flagged divergence genuine drift or acceptable variation?) rather than over the unbounded question of organizational coherence. Research on high-reliability organizations offers a partial parallel. LaPorte and Consolini (1991) document how much such organizations depend on close observation at the operating level. They also found that in high-tempo work authority shifts to skilled operators, whatever their rank. The strict separation proposed here is therefore this framework&#x27;s own design, not a finding of that literature. In the HRO cases LaPorte and Consolini studied, the observation function operates on systems with intrinsic quality signals (physical indicators, observable conditions), whereas AI continuity monitoring requires observation through active comparison against an external reference standard because AI output carries no intrinsic quality signal. This disanalogy makes the AI continuity case more demanding than the HRO case, not less: the observation function cannot rely on frontline human operators detecting visible anomalies but must be supported by monitoring functions capable of continuous canonical comparison at scale. The HRO literature supports close observation as a condition of organizational reliability; SM-011 applies that to a domain where the observation function requires dedicated architectural support rather than trained human perception.</p>
 
 <p>The observation/adjudication architecture is not the rejection of automated monitoring, sampling, and hierarchical review. It incorporates elements of all three within a structure that prevents each element&#x27;s characteristic failure mode from being fatal. The guardian function is automated pattern detection, but it is not fully automated monitoring because adjudicative authority remains with human roles. The second-order verification cycle is periodic assessment, but it is not sampling-based audit because it targets the monitoring function&#x27;s calibration rather than sampling the interaction surface. The authority structure is hierarchical, but it is not hierarchical review because each level exercises judgment over a bounded question rather than re-executing the monitoring function at a higher level. The observation/adjudication separation is the structural constraint that allows these elements to function without reproducing the failures they exhibit in isolation.</p>
 
@@ -234,7 +234,7 @@
 
 <p>If a guardian detects potential canon fragmentation between two teams, it surfaces the signal to the authority role responsible for canon governance. It does not determine which team&#x27;s interpretation is correct. If a guardian detects verification decay in an artifact&#x27;s propagation chain, it flags the artifact for review. It does not revoke the artifact&#x27;s status or halt the workflow.</p>
 
-<p>The guardian role is valuable precisely because it is bounded. It extends observational reach without compromising governance clarity. This structural separation mirrors the sensitivity-to-operations principle documented in High-Reliability Organization research, where empowering frontline observers to detect weak signals of operational failure without granting them adjudicative authority is the mechanism through which complex organizations maintain awareness of drift at scales exceeding centralized monitoring capacity (Weick and Sutcliffe, 2001). The same principle that enables HROs to catch latent failures before they cascade applies directly to guardian architecture: the value of the monitoring role is in its separation from decision authority, not despite it.</p>
+<p>The guardian role is valuable precisely because it is bounded. It extends observational reach without compromising governance clarity. The guardian&#x27;s attention to weak signals draws on the sensitivity-to-operations principle in High-Reliability Organization research (Weick and Sutcliffe, 2001). Unlike that research, where decisions move to the people with the most expertise, often on the front line, this framework keeps decision authority out of the guardian role by design.</p>
 
 <h3>4.3 Guardian Types</h3>
 
@@ -376,7 +376,7 @@
 
 <p>SM-011 specifies the architecture for delegated monitoring at Level 2 (organizational scale). It does not address Level 3 (inter-organizational or civilizational-scale monitoring), which requires additional coordination mechanisms beyond the scope of organizational deployment.</p>
 
-<p>SM-011 assumes cooperative or partially cooperative governance environments, consistent with SM-003&#x27;s topology/incentives boundary. The bounded rationality dynamics analyzed in SI-WP-007 and reflected in the failure modes of Section 5 operate within this cooperative assumption: satisficing actors are not adversarial, but their rational self-interest under bounded conditions produces degradation that the cooperative governance architecture must structurally address. SM-011&#x27;s failure mode taxonomy and second-order verification cycle are designed precisely for this intermediate condition: actors who comply formally while satisficing operationally. SM-007 addresses the distinct case of actors who intentionally circumvent or corrupt the monitoring function.</p>
+<p>SM-011 assumes cooperative or partially cooperative governance environments, consistent with SM-003&#x27;s topology/incentives boundary. The bounded rationality dynamics analyzed in SI-WP-007 and reflected in the failure modes of Section 5 operate within this cooperative assumption: satisficing actors are not adversarial, but their rational self-interest under bounded conditions produces degradation that the cooperative governance architecture must structurally address. SM-011&#x27;s failure mode taxonomy and second-order verification cycle are designed precisely for this intermediate condition: actors who comply formally while satisficing operationally. The distinct case of actors who intentionally circumvent or corrupt the monitoring function is not addressed here.</p>
 
 <p>SM-011 does not specify particular tools, platforms, or technical implementations for monitoring functions. The architecture defines what must be monitored, what boundaries must be maintained, what failure modes must be addressed, and what governance structures must be in place. The technical implementation of monitoring functions is an organizational decision that falls outside the scope of this document.</p>
 
@@ -393,7 +393,7 @@
 <div class="dep-block">
   <div class="dep-label">Document Dependencies</div>
   <p><strong>Prerequisites:</strong> SF0005 (CAM), SF0037 (CVP), SF0038 (IVP), SF0039 (CRD), SM-003</p>
-  <p><strong>Enables:</strong> Institutional Scaling and Governance Research (Advanced Phase), SI0000 (Capstone)</p>
+  <p><strong>Enables:</strong> Institutional Scaling and Governance Research (Advanced Phase)</p>
   <p style="margin-bottom:0;"><strong>Scale:</strong> Level 2 (primary), Level 3 (essential for institutional-scale monitoring infrastructure)</p>
 </div>
 
@@ -410,22 +410,22 @@
   <li>Gantz, T. W. (2026). Control Without a Coupling: Why Persistence, Agency, and Capability Void Real-Time Human Control of AI Loops. Synthience Institute. SI-WP-012. <a href="https://doi.org/10.5281/zenodo.20676451" target="_blank" rel="noopener">DOI: 10.5281/zenodo.20676451</a></li>
   <li>LaPorte, T. R. and Consolini, P. M. (1991). Working in Practice but Not in Theory: Theoretical Challenges of &ldquo;High-Reliability Organizations.&rdquo; <em>Journal of Public Administration Research and Theory</em>, 1(1), 19&ndash;48.</li>
   <li>Reason, J. (1997). <em>Managing the Risks of Organizational Accidents.</em> Ashgate Publishing.</li>
-  <li>Weick, K. E. and Sutcliffe, K. M. (2001). <em>Managing the Unexpected: Resilient Performance in an Age of Uncertainty.</em> Jossey-Bass.</li>
+  <li>Weick, K. E. and Sutcliffe, K. M. (2001). <em>Managing the Unexpected: Assuring High Performance in an Age of Complexity.</em> Jossey-Bass.</li>
 </ul>
 
 </div>
 
 <div class="citation-block">
   <div class="citation-label">Suggested Citation</div>
-  Gantz, T. W. (2026). Delegated Coherence Monitoring: AI-Assisted Verification and Drift Detection Under Human Governance (SM-011 v1.9). Synthience Institute. <a href="https://doi.org/10.5281/zenodo.19496669" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.19496669</a>
+  Gantz, T. W. (2026). Delegated Coherence Monitoring: AI-Assisted Verification and Drift Detection Under Human Governance (SM-011 v2.1). Synthience Institute. <a href="https://doi.org/10.5281/zenodo.19496669" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.19496669</a>
 </div>
 
 <div class="article-footer">
 <p>Document: SM-011 Mortar Series<br>
-Version: v1.9<br>
+Version: v2.1<br>
 Author: Thomas W. Gantz<br>
 Affiliation: The Synthience Institute<br>
-Date: September 2026<br>
+Date: December 2026<br>
 License: CC-BY 4.0</p>
 </div>
 
